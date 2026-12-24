@@ -1,0 +1,22 @@
+/* Phone and small-screen fixes */
+html,body{max-width:100%;overflow-x:hidden}
+#studyindia,#studyindia .wrap,#studyindia .in-grid{max-width:100%;min-width:0}
+@media (max-width:600px){
+ .bar{gap:8px;padding:8px 12px}
+ .logo img{height:38px}
+ .menu-btn{padding:7px 10px;font-size:.85rem}
+ .call{padding:8px 10px!important;font-size:.76rem!important;min-height:0!important;white-space:nowrap}
+ .fab{right:12px;bottom:max(12px,env(safe-area-inset-bottom,0px));gap:10px}
+ .fab a{width:50px;height:50px}.fab svg{width:24px;height:24px}
+}
+@media (max-width:360px){.call{font-size:.7rem!important;padding:7px 8px!important}.logo img{height:34px}}
+
+@media(max-width:800px){
+ #why .why-layout{grid-template-columns:minmax(0,1fr)!important;gap:24px!important}
+ #why .why-layout .grid.g4{grid-template-columns:minmax(0,1fr)!important;gap:18px!important}
+ #why .why-layout .grid.g4 .card:last-child{grid-column:auto}
+ #why .why-layout .card:nth-child(odd):not(:last-child){border-right:0!important;padding-right:0!important}
+ #why .why-copy h3{font-size:1.6rem}
+ #why .why-copy p{max-width:none}
+ #why .why-photo{grid-column:auto!important}
+}
